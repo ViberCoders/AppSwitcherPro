@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Enable/Disable AppSwitcherPro.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Enable</string>
+			<key>symbol</key>
+			<string>power</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Access the Control Center in App Switcher view.</string>
+			<key>label</key>
+			<string>Multi-Side</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>multiSide</string>
+			<key>label</key>
+			<string>Multi-Side</string>
+			<key>symbol</key>
+			<string>rectangle.bottomthird.inset.filled</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>detail</key>
+			<string>GSTMultiSideController</string>
+			<key>isController</key>
+			<true/>
+			<key>label</key>
+			<string>Adjust Multi-Side Settings</string>
+			<key>symbol</key>
+			<string>gearshape</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>App switcher: linear or deck.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>linear</string>
+			<key>label</key>
+			<string>Linear Switcher</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Your Home Screen as a card. Tap it to go Home, swipe it up to close all apps. Linear only.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>homeCard</string>
+			<key>label</key>
+			<string>SBCard</string>
+			<key>symbol</key>
+			<string>house.fill</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Show just your wallpaper behind the switcher.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>wallpaperOnly</string>
+			<key>label</key>
+			<string>Wallpaper Only</string>
+			<key>symbol</key>
+			<string>photo</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Pull the first card to the left, slide your finger up or down to an action until it turns red, then let go.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>detail</key>
+			<string>GSTQuickActionsController</string>
+			<key>isController</key>
+			<true/>
+			<key>label</key>
+			<string>Quick Actions</string>
+			<key>symbol</key>
+			<string>ellipsis</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Swipe down on any app in the app switcher to prevent it from being closed.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>detail</key>
+			<string>GSTLockController</string>
+			<key>isController</key>
+			<true/>
+			<key>label</key>
+			<string>App Lock</string>
+			<key>symbol</key>
+			<string>lock.fill</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>respring</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Respring</string>
+			<key>symbol</key>
+			<string>arrow.clockwise</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>shareDiagnostics:</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Share Diagnostics</string>
+			<key>symbol</key>
+			<string>square.and.arrow.up</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerAlignment</key>
+			<integer>1</integer>
+			<key>footerText</key>
+			<string>Gesto by @gabrielefilipp5 and @aesign_ on X
+SBCard by @ijulioverne on X
+
+AppSwitcherPro VERSION</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>AppSwitcherPro</string>
+</dict>
+</plist>

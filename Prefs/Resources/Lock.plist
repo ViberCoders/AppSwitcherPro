@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Enable App Lock.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>lock</string>
+			<key>label</key>
+			<string>Enable</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Automatically lock applications that play audio.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>lockNowPlaying</string>
+			<key>label</key>
+			<string>Now Playing</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>If enabled, locked apps are protected only from the Close All Quick Action. You can still swipe them away one by one.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>lockIndividually</string>
+			<key>label</key>
+			<string>Close Apps Individually</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Feel a haptic response when locking an app.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>lockHaptic</string>
+			<key>label</key>
+			<string>Haptic Feedback</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>App Lock</string>
+</dict>
+</plist>

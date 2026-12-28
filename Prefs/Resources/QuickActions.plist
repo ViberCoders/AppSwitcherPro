@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Pull the first card to the left to reveal them. The action next to your finger turns red and runs when you let go. Move back to the right to cancel. Pull further on Play to get Next.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>quickActions</string>
+			<key>label</key>
+			<string>Enable</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>You can have a maximum of 5 quick actions, or 4 when Multi-Side is enabled.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>detail</key>
+			<string>GSTManageController</string>
+			<key>isController</key>
+			<true/>
+			<key>label</key>
+			<string>Manage Quick Actions</string>
+			<key>symbol</key>
+			<string>list.bullet</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>How many seconds an action has to stay red before letting go runs it. Use this to prevent accidents.</string>
+			<key>label</key>
+			<string>Delay</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.0</real>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>qaDelay</string>
+			<key>max</key>
+			<real>2.0</real>
+			<key>min</key>
+			<real>0.0</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Feel a haptic response when activating a Quick Action.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>qaHaptic</string>
+			<key>label</key>
+			<string>Haptic Feedback</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Darken the color of the Quick Action toggles.</string>
+		</dict>
+		<dict>
+			<key>PostNotification</key>
+			<string>com.0utlier.appswitcherpro/prefs</string>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.0utlier.appswitcherpro</string>
+			<key>key</key>
+			<string>qaDark</string>
+			<key>label</key>
+			<string>Dark Mode</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>Quick Actions</string>
+</dict>
+</plist>

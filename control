@@ -1,0 +1,12 @@
+Package: com.0utlier.appswitcherpro
+Name: AppSwitcherPro
+Version: 1.0.0~beta10
+Architecture: iphoneos-arm64
+Description: Linear app switcher with your Control Center right below the cards and your Home Screen as a card, for iOS 15. Open source. Inspired by Gesto and SBCard.
+Maintainer: 0utlier
+Author: 0utlier
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 16.0), mobilesubstrate, preferenceloader
+Conflicts: com.0utlier.gesto15, com.blackhole.gesto, com.blackhole.gesto13
+Replaces: com.0utlier.gesto15
+Icon: file:///var/jb/Library/PreferenceBundles/AppSwitcherProPrefs.bundle/header@3x.png
