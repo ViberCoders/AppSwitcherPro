@@ -31,13 +31,18 @@ static CFStringRef const kNotify = CFSTR("com.0utlier.appswitcherpro/prefs");
 - (NSString *)plist { return @"Root"; }
 - (void)viewDidLoad {
     [super viewDidLoad];
-    UIImage *icon = [UIImage imageNamed:@"header" inBundle:[NSBundle bundleForClass:self.class] compatibleWithTraitCollection:nil];
-    UIView *head = [[UIView alloc] initWithFrame:CGRectMake(0, 0, 320, 148)];
-    UIImageView *v = [[UIImageView alloc] initWithImage:icon];
-    v.frame = CGRectMake(112, 32, 96, 96);
-    v.autoresizingMask = UIViewAutoresizingFlexibleLeftMargin | UIViewAutoresizingFlexibleRightMargin;
-    [head addSubview:v];
-    self.table.tableHeaderView = head;
+    // Icon and name together in the title bar.
+    UIImageView *icon = [[UIImageView alloc] initWithImage:[UIImage imageNamed:@"icon" inBundle:[NSBundle bundleForClass:self.class] compatibleWithTraitCollection:nil]];
+    [icon.widthAnchor constraintEqualToConstant:29].active = YES;
+    [icon.heightAnchor constraintEqualToConstant:29].active = YES;
+    UILabel *name = [UILabel new];
+    name.text = @"AppSwitcherPro";
+    name.font = [UIFont systemFontOfSize:17 weight:UIFontWeightSemibold];
+    name.adjustsFontSizeToFitWidth = YES; name.minimumScaleFactor = 0.7;
+    name.accessibilityTraits = UIAccessibilityTraitHeader;
+    UIStackView *title = [[UIStackView alloc] initWithArrangedSubviews:@[icon, name]];
+    title.spacing = 7; title.alignment = UIStackViewAlignmentCenter;
+    self.navigationItem.titleView = title;
 }
 // Three cards: side by side for linear, overlapping for the deck.
 static UIImage *switcherIcon(BOOL linear) {

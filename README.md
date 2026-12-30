@@ -4,7 +4,7 @@
 
 A linear app switcher with Control Center right below the cards, for iOS 15 on rootless jailbreaks (Dopamine).
 
-> **Status: 1.0.0 beta 10.** Runs on iOS 15.1 (iPhone SE) and 15.8.6 (iPhone 7).
+Version 1.0.0. Tested on iOS 15.1 (iPhone SE) and 15.8.6 (iPhone 7).
 
 ## Features
 
